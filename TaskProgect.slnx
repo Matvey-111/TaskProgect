@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="../Contract/Contract.csproj" Id="4117c6be-b633-4081-b53e-2eb49acb56ca" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="Frontend/frontend.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="NotificationService/NotificationService.csproj" Id="dccc6eaf-5802-47bc-a3bc-2357f617760b" />
+  <Project Path="TodoService/TodoService.csproj" Id="5aee8105-9f74-4f18-824e-da830db84d1d" />
+  <Project Path="UserService/UserService.csproj" />
+</Solution>

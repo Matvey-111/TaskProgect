@@ -1,0 +1,20 @@
+services:
+  userservice:
+    image: ${DOCKER_REGISTRY-}userservice
+    build:
+      context: .
+      dockerfile: UserService\Dockerfile
+
+  notificationservice:
+    image: ${DOCKER_REGISTRY-}notificationservice
+    build:
+      context: .
+      dockerfile: NotificationService\Dockerfile
+
+
+  todoservice:
+    image: ${DOCKER_REGISTRY-}todoservice
+    build:
+      context: .
+      dockerfile: TodoService\Dockerfile
+
